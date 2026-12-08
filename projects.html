@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Anish Tripuramallu</title>
+  <meta name="description" content="Projects by Anish Tripuramallu across business operations and technology.">
+  <meta name="author" content="Anish Tripuramallu">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="prompt">~/</span>anish<span class="prompt">_</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills &amp; Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">portfolio</p>
+        <h1>ls ./projects</h1>
+        <p class="lead-muted mb-0">Five projects across business and technology. Each one covers what I did and the tools behind it.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="mb-2" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">all</button>
+          <button type="button" class="filter-btn" data-filter="business" aria-pressed="false">business</button>
+          <button type="button" class="filter-btn" data-filter="tech" aria-pressed="false">tech</button>
+        </div>
+        <p id="project-count" class="mono small text-muted-2 mb-4" aria-live="polite">Showing 5 of 5 projects</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 project-item" data-category="business tech">
+            <article class="card-signal">
+              <p class="meta mb-1">Supply Circle Inc. &middot; Dec 2023 &ndash; Jan 2025</p>
+              <h3>Student mental health app</h3>
+              <p class="text-muted-2">Co-founded a nonprofit that built a mental health app for students. The app later moved to an ed-tech startup so it could keep scaling.</p>
+              <ul><li>Managed 6+ developers against delivery and deployment milestones</li><li>Pitched 12+ school administrators and secured $10.5K+ in contracts serving 4,000+ Howard County students</li></ul>
+              <p class="mono small text-muted-2 mb-1">stack:</p>
+              <div><span class="tag ">Product management</span><span class="tag ">Agile delivery</span><span class="tag ">Stakeholder pitches</span><span class="tag ">Ed-tech</span></div>
+              
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 project-item" data-category="tech business">
+            <article class="card-signal">
+              <p class="meta mb-1">Personal venture &middot; 2026</p>
+              <h3>The Daily Shoe</h3>
+              <p class="text-muted-2">A daily blackjack card-counting trainer built for a Gen Z audience, with a paid Pro tier.</p>
+              <ul><li>Tiered lessons that start at beginner Hi-Lo and build up to advanced counting</li><li>A daily challenge loop inspired by popular daily puzzle games</li></ul>
+              <p class="mono small text-muted-2 mb-1">stack:</p>
+              <div><span class="tag ">HTML</span><span class="tag ">CSS</span><span class="tag ">JavaScript</span><span class="tag ">Stripe</span><span class="tag ">Netlify</span></div>
+              <p class="mb-0 mt-2"><a href="https://thedailyshoe.io" target="_blank" rel="noopener">Visit thedailyshoe.io <span class="visually-hidden">(opens in a new tab)</span>&#8599;</a></p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 project-item" data-category="tech">
+            <article class="card-signal">
+              <p class="meta mb-1">Personal project &middot; 2026</p>
+              <h3>Signal scanner</h3>
+              <p class="text-muted-2">A Python stock scanner that searches US stocks on its own and flags short-term swing setups with clear signals. Built for learning, not investment advice.</p>
+              <ul><li>Analyzes five years of price history for each stock</li><li>Built and run in Google Colab notebooks</li></ul>
+              <p class="mono small text-muted-2 mb-1">stack:</p>
+              <div><span class="tag ">Python</span><span class="tag ">Google Colab</span><span class="tag ">Data analysis</span><span class="tag ">Data visualization</span></div>
+              
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 project-item" data-category="business">
+            <article class="card-signal">
+              <p class="meta mb-1">Textron Systems &middot; 2026</p>
+              <h3>Trade show inventory system</h3>
+              <p class="text-muted-2">A central Excel system for tracking trade show inventory across company events.</p>
+              <ul><li>Tracks stock levels, unit costs, reorder points and vendor details in one place</li><li>Gave the events team a single source of truth in place of scattered tracking</li></ul>
+              <p class="mono small text-muted-2 mb-1">stack:</p>
+              <div><span class="tag ">Excel</span><span class="tag ">Inventory tracking</span><span class="tag ">Vendor management</span><span class="tag ">Process design</span></div>
+              
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 project-item" data-category="business">
+            <article class="card-signal">
+              <p class="meta mb-1">UMBC &middot; Sep &ndash; Dec 2025</p>
+              <h3>Campus refill station initiative</h3>
+              <p class="text-muted-2">A proposal to retrofit water bottle refill stations in high-traffic UMBC spots, including the University Center and the Library.</p>
+              <ul><li>Built a financial model covering $7K in up-front equipment and labor plus $560 a year in maintenance</li><li>Planned the full timeline from ordering and water testing through installation and promotion</li></ul>
+              <p class="mono small text-muted-2 mb-1">stack:</p>
+              <div><span class="tag ">Excel</span><span class="tag ">Financial modeling</span><span class="tag ">Project timeline</span><span class="tag ">Stakeholder presentation</span></div>
+              
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0 mono">&copy; <span data-year>2026</span> Anish Tripuramallu &middot; Built with Bootstrap 5 for IS 202</p>
+      <p class="mb-0"><a href="mailto:anishtrip01@gmail.com">anishtrip01@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
